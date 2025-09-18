@@ -1,69 +1,39 @@
-# React + TypeScript + Vite
+# React Practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 O‘zbekcha (Uzbek)
+Bu repozitory React o‘rganish uchun yaratilgan.  
+Men har bir **roadmap step** uchun alohida branch ochib ishlayman:
 
-Currently, two official plugins are available:
+- `step-2-components`, `step-3-rendering`, `step-4-hooks`, ...
+- Har bir branchda tegishli step bo‘yicha kodlar va amaliy mashqlar bo‘ladi.
+- **Main branch** toza qoladi, hech qachon merge qilinmaydi.
+- Qachondir biror narsani qayta ko‘rishim kerak bo‘lsa, shu step branchiga qaytib o‘rganaman.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+👉 Demak, bu repo mening **React o‘quv arxivim** hisoblanadi.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📌 English
+This repository is created for learning React step by step.  
+For each **roadmap step**, I create a separate branch:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- `step-2-components`, `step-3-rendering`, `step-4-hooks`, ...
+- Each branch contains code and practice related to that step.
+- The **main branch** stays clean and will never be merged.
+- Whenever I need to review something, I can switch back to the specific step branch.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+👉 So this repository serves as my **React learning archive**.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📌 Русский
+Этот репозиторий создан для пошагового изучения React.  
+Для каждого шага **roadmap** я создаю отдельную ветку:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- `step-2-components`, `step-3-rendering`, `step-4-hooks`, ...
+- В каждой ветке находятся коды и практические задания по соответствующему шагу.
+- **Main branch** остаётся чистым, никогда не будет слит с другими ветками.
+- Когда нужно что-то повторить, я просто перехожу в нужную ветку.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+👉 Таким образом, этот репозиторий является моим **архивом обучения React**.
+

@@ -1,32 +1,14 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
       <p className="read-the-docs">
-        React Practice
+        React Practice 
+      </p>
+      <p>
+        Ushbu repozitoryda React Js va Ts bo'yicha amaliy va nazariy bilimlarni oshiramiz , o'quv rejasi roadmap.sh saytidan olingan roadmap orqali tuzilgan , har bir step yani bo'limlar alohidadan branchlarga qo'shiladi . Masalan : 2 step Components da Functional component , jsz va hokazo haqida ma'lumot berilgan men esa shu mavzularni o'rrganib step-2-components branchiga push qilaman , qachondir kerak bo'lsa kerakli branchga o'tib o'rganishim mumkin.
       </p>
     </>
   )

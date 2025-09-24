@@ -1,17 +1,34 @@
-import './App.css'
+import React from "react";
+import "./App.css"
+import { LifeCycleComponent } from "./components/LifeCycleComponent";
+import { RenderPropsComponent } from "./components/RenderPropsComponent";
+import { RefInputComponent } from "./components/RefInputComponent";
+import { EventComponent } from "./components/EventComponent";
+import { HocComponent } from "./components/HocComponent";
+import ListAndKeys from "./components/ListAndKeys";
 
-function App() {
-
+export default function App() {
   return (
     <>
-      <p className="read-the-docs">
-        React Practice 
-      </p>
-      <p>
-        Ushbu repozitoryda React Js va Ts bo'yicha amaliy va nazariy bilimlarni oshiramiz , o'quv rejasi roadmap.sh saytidan olingan roadmap orqali tuzilgan , har bir step yani bo'limlar alohidadan branchlarga qo'shiladi . Masalan : 2 step Components da Functional component , jsz va hokazo haqida ma'lumot berilgan men esa shu mavzularni o'rrganib step-2-components branchiga push qilaman , qachondir kerak bo'lsa kerakli branchga o'tib o'rganishim mumkin.
-      </p>
-    </>
-  )
-}
+      <h1>Step 3 – Rendering</h1>
 
-export default App
+      <h2>1. Lifecycle</h2>
+      <LifeCycleComponent />
+
+      <h2>2. Lists and Keys</h2>
+      < ListAndKeys/>
+
+      <h2>3. Render Props</h2>
+      <RenderPropsComponent />
+
+      <h2>4. Refs</h2>
+      <RefInputComponent />
+
+      <h2>5. Events</h2>
+      <EventComponent />
+
+      <h2>6. Higher Order Components (HOC)</h2>
+      <HocComponent />
+    </>
+  );
+}

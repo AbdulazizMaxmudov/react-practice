@@ -1,39 +1,120 @@
-# React Practice
+# React Hooks - Step 4
 
-## 📌 O‘zbekcha (Uzbek)
-Bu repozitory React o‘rganish uchun yaratilgan.  
-Men har bir **roadmap step** uchun alohida branch ochib ishlayman:
+Bu loyihada React Hook'larning barcha asosiy turlari va ularning amaliy misollari mavjud.
 
-- `step-2-components`, `step-3-rendering`, `step-4-hooks`, ...
-- Har bir branchda tegishli step bo‘yicha kodlar va amaliy mashqlar bo‘ladi.
-- **Main branch** toza qoladi, hech qachon merge qilinmaydi.
-- Qachondir biror narsani qayta ko‘rishim kerak bo‘lsa, shu step branchiga qaytib o‘rganaman.
+## 📚 O'rganilgan Hook'lar
 
-👉 Demak, bu repo mening **React o‘quv arxivim** hisoblanadi.
+### 1. **useState** 
+- Component state'ini boshqarish
+- Primitive va complex data type'lar bilan ishlash
+- Previous state pattern
+
+### 2. **useEffect**
+- Side effect'larni boshqarish
+- Component lifecycle (mount, update, unmount)
+- Dependency array
+- Cleanup function'lar
+
+### 3. **useContext**
+- Global state management
+- Props drilling muammosini hal qilish
+- Theme va User context misollari
+
+### 4. **useReducer**
+- Murakkab state logic'ni boshqarish
+- Redux pattern'iga o'xshash
+- Action'lar orqali state o'zgarishi
+
+### 5. **useMemo**
+- Performance optimization
+- Qimmat hisob-kitoblarni cache qilish
+- Dependency-based memoization
+
+### 6. **useCallback**
+- Function'larni memoize qilish
+- Child component re-render'ini oldini olish
+- React.memo bilan birgalikda ishlatish
+
+### 7. **useRef**
+- DOM element'larga direct access
+- Mutable value'larni saqlash
+- Timer reference'larini boshqarish
+
+### 8. **React.memo**
+- Component'larni memoize qilish
+- Props comparison
+- Performance optimization
+
+### 9. **Custom Hooks**
+- Logic'ni qayta ishlatish
+- Code reusability
+- 5 xil custom hook misoli
+
+## 🗂️ Fayl Strukturasi
+
+```
+src/
+├── components/
+│   └── hooks/
+│       ├── UseStateExamples.jsx
+│       ├── UseEffectExamples.jsx
+│       ├── UseContextExamples.jsx
+│       ├── UseReducerExamples.jsx
+│       ├── UseMemoExamples.jsx
+│       ├── UseCallbackExamples.jsx
+│       ├── UseRefExamples.jsx
+│       ├── ReactMemoExamples.jsx
+│       └── CustomHooksExamples.jsx
+├── App.jsx
+└── README.md
+```
+
+## 🚀 Ishga Tushirish
+
+```bash
+npm install
+npm run dev
+```
+
+## 📝 Har Bir Hook'ning Asosiy Qoidalari
+
+### Hook'lar Qoidalari:
+- Faqat React function component yoki custom hook ichida chaqiring
+- Hook'larni har doim component'ning yuqori qismida chaqiring
+- Conditional yoki loop ichida chaqirmang
+
+### Performance Hook'lari:
+- **useMemo**: Qiymat expensive bo'lganda ishlatish
+- **useCallback**: Child component'da re-render muammosi bo'lganda
+- **React.memo**: Props tez-tez o'zgarmaydigan component'lar uchun
+
+### State Management:
+- **useState**: Oddiy state uchun
+- **useReducer**: Murakkab state logic uchun
+- **useContext**: Global state uchun
+
+## 🔧 Custom Hook'lar
+
+Loyihada 5 ta custom hook mavjud:
+
+1. **useCounter** - Counter logic'ni qayta ishlatish uchun
+2. **useLocalStorage** - localStorage bilan ishlash uchun
+3. **useFetch** - API call'larni soddalashtirish uchun
+4. **useToggle** - Boolean state'ni toggle qilish uchun
+5. **useInput** - Form input'larini boshqarish uchun
+
+## 📖 Qo'shimcha Ma'lumot
+
+- Har bir component'da console.log'lar mavjud - browser console'ini oching
+- localStorage misollarini sinab ko'rish uchun browser DevTools'dan foydalaning
+- Network tab'da API call'larni kuzating
+
+## 🎯 Keyingi Qadamlar
+
+1. Hook'lar Best Practices'ni o'rganish
+2. Performance optimization texnikalarini chuqurroq o'rganish
+3. Custom Hook'larni o'z loyihalaringizda ishlatish
 
 ---
 
-## 📌 English
-This repository is created for learning React step by step.  
-For each **roadmap step**, I create a separate branch:
-
-- `step-2-components`, `step-3-rendering`, `step-4-hooks`, ...
-- Each branch contains code and practice related to that step.
-- The **main branch** stays clean and will never be merged.
-- Whenever I need to review something, I can switch back to the specific step branch.
-
-👉 So this repository serves as my **React learning archive**.
-
----
-
-## 📌 Русский
-Этот репозиторий создан для пошагового изучения React.  
-Для каждого шага **roadmap** я создаю отдельную ветку:
-
-- `step-2-components`, `step-3-rendering`, `step-4-hooks`, ...
-- В каждой ветке находятся коды и практические задания по соответствующему шагу.
-- **Main branch** остаётся чистым, никогда не будет слит с другими ветками.
-- Когда нужно что-то повторить, я просто перехожу в нужную ветку.
-
-👉 Таким образом, этот репозиторий является моим **архивом обучения React**.
-
+**Eslatma**: Barcha hook'lar real loyihalarda qo'llaniladigan pattern'larga asoslangan.

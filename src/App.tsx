@@ -1,17 +1,24 @@
-import './App.css'
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { ThemeProvider } from "./context/ThemeContext";
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Profile from "./pages/Profile";
 
-function App() {
-
+export default function App() {
   return (
-    <>
-      <p className="read-the-docs">
-        React Practice 
-      </p>
-      <p>
-        Ushbu repozitoryda React Js va Ts bo'yicha amaliy va nazariy bilimlarni oshiramiz , o'quv rejasi roadmap.sh saytidan olingan roadmap orqali tuzilgan , har bir step yani bo'limlar alohidadan branchlarga qo'shiladi . Masalan : 2 step Components da Functional component , jsz va hokazo haqida ma'lumot berilgan men esa shu mavzularni o'rrganib step-2-components branchiga push qilaman , qachondir kerak bo'lsa kerakli branchga o'tib o'rganishim mumkin.
-      </p>
-    </>
-  )
+    <ThemeProvider>
+      <BrowserRouter>
+        <nav style={{ display: "flex", gap: "1rem" }}>
+          <Link to="/">Home</Link>
+          <Link to="/about">About</Link>
+          <Link to="/profile">Profile</Link>
+        </nav>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/profile" element={<Profile />} />
+        </Routes>
+      </BrowserRouter>
+    </ThemeProvider>
+  );
 }
-
-export default App

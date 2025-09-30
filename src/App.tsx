@@ -1,15 +1,47 @@
+import { Route, Routes } from 'react-router-dom'
 import './App.css'
+import { AuthProvider } from './context/AuthContext'
+import Layout from './components/Layout'
+import { Home } from './pages/Home'
+import { About } from './pages/About'
+import { Users } from './pages/Users'
+import { UserDetail } from './pages/UserDetail'
+import ProtectedRoute from './components/ProtectedRoute'
+import { Dashboard } from './pages/Dashboard'
+import { Login } from './pages/Login'
+import { NotFound } from './pages/NotFound'
 
 function App() {
 
   return (
     <>
-      <p className="read-the-docs">
-        React Practice 
-      </p>
-      <p>
-        Ushbu repozitoryda React Js va Ts bo'yicha amaliy va nazariy bilimlarni oshiramiz , o'quv rejasi roadmap.sh saytidan olingan roadmap orqali tuzilgan , har bir step yani bo'limlar alohidadan branchlarga qo'shiladi . Masalan : 2 step Components da Functional component , jsz va hokazo haqida ma'lumot berilgan men esa shu mavzularni o'rrganib step-2-components branchiga push qilaman , qachondir kerak bo'lsa kerakli branchga o'tib o'rganishim mumkin.
-      </p>
+      <AuthProvider>
+      <Routes>
+        {/* Public Routes with Layout */}
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="about" element={<About />} />
+          <Route path="users" element={<Users />} />
+          <Route path="users/:id" element={<UserDetail />} />
+          
+          {/* Protected Route */}
+          <Route 
+            path="dashboard" 
+            element={
+              <ProtectedRoute>
+                <Dashboard />
+              </ProtectedRoute>
+            } 
+          />
+        </Route>
+
+        {/* Login Route (without Layout) */}
+        <Route path="/login" element={<Login />} />
+        
+        {/* 404 Route */}
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </AuthProvider>
     </>
   )
 }

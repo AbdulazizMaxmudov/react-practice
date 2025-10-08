@@ -1,15 +1,20 @@
-import './App.css'
+import AxiosExample from "./components/AxiosExample"
+import FetchExample from "./components/FetchExample"
+import ReactQueryExample from "./components/ReactQueryExample"
 
 function App() {
 
   return (
     <>
-      <p className="read-the-docs">
-        React Practice 
-      </p>
-      <p>
-        Ushbu repozitoryda React Js va Ts bo'yicha amaliy va nazariy bilimlarni oshiramiz , o'quv rejasi roadmap.sh saytidan olingan roadmap orqali tuzilgan , har bir step yani bo'limlar alohidadan branchlarga qo'shiladi . Masalan : 2 step Components da Functional component , jsz va hokazo haqida ma'lumot berilgan men esa shu mavzularni o'rrganib step-2-components branchiga push qilaman , qachondir kerak bo'lsa kerakli branchga o'tib o'rganishim mumkin.
-      </p>
+      <div style={{ padding: '20px' }}>
+      <h1>API Calls Examples</h1>
+      
+      <div style={{ display: 'grid', gap: '20px', marginTop: '20px' }}>
+        <FetchExample />
+        <AxiosExample />
+        <ReactQueryExample />
+      </div>
+    </div>
     </>
   )
 }
